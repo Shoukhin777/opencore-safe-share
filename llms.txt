@@ -1,0 +1,11 @@
+# OpenCore Safe Share
+
+> Share your OpenCore EFI folder without your serial numbers, board ID, network address, boot password and Wi-Fi passwords. Makes a clean copy and then searches it for every old value.
+
+- README.md
+- share.py
+- tool.py
+- test_tool.py
+
+Limits: It knows the places where OpenCore and itlwm keep private values. A name or address in your own comments or file names is not found. Look through the copy before you publish it.
+It reads the files you name and writes only the outputs you ask for. It uses no network.
